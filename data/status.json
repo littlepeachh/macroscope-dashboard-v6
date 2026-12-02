@@ -55,11 +55,11 @@
     },
     "market": {
       "status": "success",
-      "rows": 24249,
-      "started_at": "2026-12-02T14:05:32+08:00",
-      "finished_at": "2026-12-02T14:05:54+08:00",
+      "rows": 24258,
+      "started_at": "2026-12-03T01:27:49+08:00",
+      "finished_at": "2026-12-03T01:28:11+08:00",
       "latest_date": "20261202",
-      "total_cached_rows": 34240,
+      "total_cached_rows": 34251,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -87,17 +87,17 @@
         },
         "^IXIC": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "^GSPC": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "^DJI": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "DX-Y.NYB": {
@@ -107,69 +107,69 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "MU": {
           "status": "success",
-          "rows": 1738,
+          "rows": 1739,
           "source": "Yahoo Finance / yfinance"
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1695,
+          "rows": 1694,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1695,
+          "rows": 1694,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34240
+      "cached_rows": 34251
     },
     "global_macro": {
       "status": "success",
       "rows": 2,
-      "started_at": "2026-12-01T18:55:43+08:00",
-      "finished_at": "2026-12-01T19:04:57+08:00",
-      "latest_date": "20261127",
-      "total_cached_rows": 142,
+      "started_at": "2026-12-03T01:28:11+08:00",
+      "finished_at": "2026-12-03T01:37:25+08:00",
+      "latest_date": "20261130",
+      "total_cached_rows": 144,
       "source_details": {
         "DGS2": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261127",
+          "latest_date": "20261130",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=45)\"))",
@@ -179,7 +179,7 @@
         "DGS10": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261127",
+          "latest_date": "20261130",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=45)\"))",
@@ -188,11 +188,11 @@
         }
       },
       "latest_by_series": {
-        "DGS2": "20261127",
-        "DGS10": "20261127"
+        "DGS2": "20261130",
+        "DGS10": "20261130"
       },
       "note": "DGS10独立抓取；DGS2失败不会阻止美国10年期国债收益率更新。",
-      "cached_rows": 142
+      "cached_rows": 144
     },
     "valuation": {
       "status": "success",
@@ -257,8 +257,8 @@
     "deviation": {
       "status": "success",
       "rows": 1760,
-      "started_at": "2026-12-02T14:07:31+08:00",
-      "finished_at": "2026-12-02T14:07:31+08:00",
+      "started_at": "2026-12-03T01:37:25+08:00",
+      "finished_at": "2026-12-03T01:37:25+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 1760,
       "method": "(指数收盘/10周或20周均线-1)×100%",
@@ -309,7 +309,7 @@
       "error": "DataFetchError(\"A股实时行情失败: 东方财富沪深京A股实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。') | 新浪沪深京A股实时行情: 当前AKShare版本无此接口 | 东方财富沪深A股分市场行情: DataFetchError('数据源返回空表')\")"
     }
   },
-  "updated_at": "2026-12-02T16:15:11+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "evening"
+  "updated_at": "2026-12-03T01:27:49+08:00",
+  "overall_status": "success",
+  "last_update_mode": "global"
 }
