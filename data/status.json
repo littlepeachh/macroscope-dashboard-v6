@@ -4,8 +4,8 @@
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-03T08:19:56+08:00",
-      "finished_at": "2026-12-03T08:20:09+08:00",
+      "started_at": "2026-12-03T20:52:14+08:00",
+      "finished_at": "2026-12-03T20:52:38+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,8 +46,8 @@
     "liquidity": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-03T08:20:09+08:00",
-      "finished_at": "2026-12-03T08:20:11+08:00",
+      "started_at": "2026-12-03T20:52:38+08:00",
+      "finished_at": "2026-12-03T20:52:40+08:00",
       "error": "DataFetchError('DR与Shibor数据源均失败')",
       "cached_rows": 5056,
       "latest_date": "20261113",
@@ -294,8 +294,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-02T16:15:29+08:00",
-      "finished_at": "2026-12-02T16:15:33+08:00",
+      "started_at": "2026-12-03T20:52:40+08:00",
+      "finished_at": "2026-12-03T20:52:43+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -309,7 +309,7 @@
       "error": "DataFetchError(\"A股实时行情失败: 东方财富沪深京A股实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。') | 新浪沪深京A股实时行情: 当前AKShare版本无此接口 | 东方财富沪深A股分市场行情: DataFetchError('数据源返回空表')\")"
     }
   },
-  "updated_at": "2026-12-03T18:36:23+08:00",
+  "updated_at": "2026-12-03T20:52:14+08:00",
   "overall_status": "partial",
-  "last_update_mode": "close"
+  "last_update_mode": "evening"
 }
