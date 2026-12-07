@@ -55,11 +55,11 @@
     },
     "market": {
       "status": "success",
-      "rows": 24291,
-      "started_at": "2026-12-07T11:30:28+08:00",
-      "finished_at": "2026-12-07T11:30:50+08:00",
+      "rows": 24302,
+      "started_at": "2026-12-08T06:05:57+08:00",
+      "finished_at": "2026-12-08T06:06:20+08:00",
       "latest_date": "20261207",
-      "total_cached_rows": 34282,
+      "total_cached_rows": 34294,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -87,17 +87,17 @@
         },
         "^IXIC": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1742,
           "source": "Yahoo Finance / yfinance"
         },
         "^GSPC": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1742,
           "source": "Yahoo Finance / yfinance"
         },
         "^DJI": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1742,
           "source": "Yahoo Finance / yfinance"
         },
         "DX-Y.NYB": {
@@ -107,42 +107,42 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1742,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1742,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1742,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1742,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1742,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1742,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1742,
           "source": "Yahoo Finance / yfinance"
         },
         "MU": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1742,
           "source": "Yahoo Finance / yfinance"
         },
         "005930.KS": {
@@ -156,7 +156,7 @@
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34282
+      "cached_rows": 34294
     },
     "global_macro": {
       "status": "success",
@@ -197,10 +197,10 @@
     "valuation": {
       "status": "success",
       "rows": 765,
-      "started_at": "2026-12-05T01:22:55+08:00",
-      "finished_at": "2026-12-05T01:23:19+08:00",
-      "latest_date": "20261204",
-      "total_cached_rows": 23670,
+      "started_at": "2026-12-08T06:06:20+08:00",
+      "finished_at": "2026-12-08T06:06:43+08:00",
+      "latest_date": "20261207",
+      "total_cached_rows": 23673,
       "indices": {
         "000001.SH": {
           "status": "failed",
@@ -234,7 +234,7 @@
           "source": "乐咕乐股 / AKShare"
         }
       },
-      "cached_rows": 23670
+      "cached_rows": 23673
     },
     "crowding": {
       "status": "demo",
@@ -257,8 +257,8 @@
     "deviation": {
       "status": "success",
       "rows": 1760,
-      "started_at": "2026-12-07T11:40:03+08:00",
-      "finished_at": "2026-12-07T11:40:03+08:00",
+      "started_at": "2026-12-08T06:06:43+08:00",
+      "finished_at": "2026-12-08T06:06:43+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 1760,
       "method": "(指数收盘/10周或20周均线-1)×100%",
@@ -304,15 +304,15 @@
     "sentiment": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-05T01:23:19+08:00",
-      "finished_at": "2026-12-05T01:23:19+08:00",
+      "started_at": "2026-12-08T06:06:43+08:00",
+      "finished_at": "2026-12-08T06:06:43+08:00",
       "latest_date": "20261030",
       "total_cached_rows": 36,
       "skipped": true,
       "note": "非A股交易时段，继续展示上一次成功快照。"
     }
   },
-  "updated_at": "2026-12-07T19:26:56+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "macro"
+  "updated_at": "2026-12-08T06:05:57+08:00",
+  "overall_status": "success",
+  "last_update_mode": "close"
 }
